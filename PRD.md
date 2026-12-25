@@ -37,7 +37,10 @@ Mnemonica Quest is a gamified flashcard trainer for memorizing the Rick Lax Mnem
 
 ### FR-2: Game Modes
 - **Flashcards** — see position, type/tap card → spaced repetition
-- **Reverse** — see card, tap position number (13-col grid)
+- **Reverse** — see card, enter position on a keypad
+- **Daily Deal** — spaced review (Leitner intervals: now, 10m, 1d, 3d, 7d, 21d)
+- **Neighbours** — name the card before/after
+- **Any Card, Any Number** — cards to cut to move a card to a position
 - **Multiple Choice** — 4 card options per position
 - **Speed Drill** — 60-second timed multiple choice
 - **Streak** — one wrong = game over
@@ -51,7 +54,8 @@ Mnemonica Quest is a gamified flashcard trainer for memorizing the Rick Lax Mnem
 
 ### FR-4: Hint System
 - 4 progressive levels: color → suit → full card name → mnemonic scene
-- No XP or streak credit if hint was used
+- A hinted answer earns no point, XP, streak or mastery credit (includes multiple-choice elimination)
+- Position-answer modes use their own steps: quarter → odd/even → scene → position
 - Hint button disables after level 4
 - Resets on each new card
 
@@ -61,10 +65,9 @@ Mnemonica Quest is a gamified flashcard trainer for memorizing the Rick Lax Mnem
 - Auto-submit when both rank and suit are selected
 - Minimum 44px touch target per Apple HIG
 
-### FR-6: Number Picker (Reverse Mode)
-- 13-column grid showing positions 1–52
-- In-range positions highlighted, out-of-range dimmed
-- Auto-submit on tap (300ms delay)
+### FR-6: Number Entry (Reverse, Any Card Any Number)
+- On-screen keypad and physical keyboard
+- Auto-submits once no longer number is possible; OK / Enter otherwise
 
 ### FR-7: XP & Level System
 - 10 XP per correct answer × combo multiplier
